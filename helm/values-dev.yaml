@@ -7,7 +7,7 @@ microservice-chart: &microservice-chart
   image:
     #    repository: pagopadcommonacr.azurecr.io/pagopamockec
     repository: ghcr.io/pagopa/pagopa-mock-ec
-    tag: "1.7.23-2-PIDM-2551-node-runtime-update"
+    tag: "1.7.23-3-PIDM-2551-node-runtime-update"
     pullPolicy: Always
   readinessProbe:
     handlerType: tcpSocket
