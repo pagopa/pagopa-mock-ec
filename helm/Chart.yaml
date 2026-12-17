@@ -2,8 +2,8 @@ apiVersion: v2
 name: mock-ec-chart
 description: Mock EC
 type: application
-version: 0.43.1
-appVersion: 1.7.23-1-PIDM-2551-node-runtime-update
+version: 0.44.0
+appVersion: 1.7.23-2-PIDM-2551-node-runtime-update
 dependencies:
   - name: microservice-chart
     version: 8.4.1
