@@ -108,7 +108,9 @@ microservice-chart: &microservice-chart
                 values:
                   - 'user'
   canaryDelivery:
-    create: false
+    create: true
+    image:
+      tag: 1.7.23-1-PIDM-2551-node-runtime-update
 mock-ec-primary:
   !!merge <<: *microservice-chart
   fullnameOverride: "mock-ec-primary"
